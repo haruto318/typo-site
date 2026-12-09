@@ -1,0 +1,9 @@
+:root { color-scheme: light dark; --text:#1A1A1A; --sub:#6B6B6B; --bg:#FAFAF7; --line:#E4E2DC; --accent:#C8452B; }
+@media (prefers-color-scheme: dark) { :root { --text:#EDEDEA; --sub:#A3A3A0; --bg:#141414; --line:#2E2E2C; --accent:#E2694F; } }
+body { margin:0; background:var(--bg); color:var(--text); font-family:"Hiragino Sans","Noto Sans JP",system-ui,sans-serif; line-height:1.8; }
+main { max-width:40rem; margin:0 auto; padding:3rem 1.25rem 4rem; }
+h1 { font-size:1.6rem; margin:0 0 .25rem; }
+h2 { font-size:1.1rem; margin:2rem 0 .5rem; padding-top:1rem; border-top:1px solid var(--line); }
+p, li { font-size:1rem; }
+.sub { color:var(--sub); font-size:.9rem; }
+a { color:var(--accent); }
